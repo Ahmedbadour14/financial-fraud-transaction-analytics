@@ -8,13 +8,19 @@ This is descriptive analytics. It is not a deployed fraud-prediction service, a 
 
 [Project resources on Google Drive](https://drive.google.com/drive/folders/1FDkRmjcbCavGXAAUjDMrZmtgLoLhoJbK?usp=sharing)
 
-The linked resources include a Tableau packaged workbook and three dashboard images. The GitHub repository currently contains this README and a license file; the workbook and images are hosted externally, not committed here.
+The linked resources include a Tableau packaged workbook. The three dashboard images and the data model diagram are committed in this repository under `images/`.
 
 ## Dashboard scope
 
 - **Executive overview:** transaction value, transaction counts, fraud-labeled records, and time trends.
+
+![Executive overview](images/01-executive-overview.jpg)
 - **Fraud monitoring:** fraud rates and amounts across segments, with interval-based comparisons in the workbook.
+
+![Fraud monitoring](images/02-fraud-monitoring.jpg)
 - **Transaction & channel behavior:** transaction patterns by time, channel, and other available dimensions.
+
+![Transaction & channel behavior](images/03-transaction-channel-behavior.jpg)
 
 ## Measures and interpretation
 
@@ -29,6 +35,8 @@ The workbook's `Total Transactions` calculation counts non-null customer IDs, wh
 ## Data model
 
 The packaged workbook uses a transaction fact table and related dimensions for date, geography, demographics, device, merchant category, transaction type, and account type. This README describes the supplied Tableau artifact and does not claim that SQL, Python, Power Query, DAX, or a machine-learning application is included in this repository.
+
+![Data model star schema](images/04-data-model-star-schema.jpg)
 
 ## Open and review
 
